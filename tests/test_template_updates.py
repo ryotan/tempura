@@ -190,6 +190,8 @@ class TemplateUpdates(unittest.TestCase):
         self.assertEqual(self.answers(), {
             "_commit": tag, "_src_path": str(self.source), "default_branch": default_branch,
         })
+        content = (self.target / ANSWERS_FILE).read_bytes()
+        self.assertEqual(content, content.rstrip(b"\n") + b"\n")
 
     def expected_caller(self, tag, branch_filter="main"):
         sha = self.git(self.source, "rev-parse", f"{tag}^{{commit}}")
