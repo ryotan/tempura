@@ -10,7 +10,7 @@ disable_backends = [
 ]
 
 [tools]
-bun = "1.4.2"
+bun = "1.4.5"
 node = "24.22.1"
 python = "3.13.18"
 uv = "0.13.7"
