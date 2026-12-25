@@ -13,7 +13,7 @@ disable_backends = [
 bun = "1.4.5"
 node = "24.22.1"
 python = "3.13.18"
-uv = "0.13.7"
+uv = "0.14.0"
 "aqua:jdx/jactionlint" = "2.3.0"
 "aqua:koalaman/shellcheck" = "0.11.0"
 
