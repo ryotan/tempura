@@ -14,7 +14,7 @@ bun = "1.5.0"
 node = "26.15.1"
 python = "3.15.3"
 uv = "0.14.0"
-"aqua:jdx/jactionlint" = "2.7.2"
+"github:jdx/arbitre" = "3.1.0"
 "aqua:koalaman/shellcheck" = "0.12.0"
 
 [env]
@@ -27,11 +27,11 @@ run = "bun run check:presets"
 
 [tasks."check:workflows"]
 description = "Check source workflows offline; CI also requires successful online checks."
-run = "uv run --locked --only-group workflow-lint jactionlint --config-file .github/jactionlint.yaml --no-online --no-baseline"
+run = "uv run --locked --only-group workflow-lint arbitre --config-file .github/arbitre.yaml --no-online --no-baseline"
 
 [tasks."check:workflows:online"]
 description = "Check source workflows with required online lookups."
-run = "uv run --locked --only-group workflow-lint jactionlint --config-file .github/jactionlint.yaml --no-baseline"
+run = "uv run --locked --only-group workflow-lint arbitre --config-file .github/arbitre.yaml --no-baseline"
 
 [tasks."check:templates"]
 description = "Exercise native Copier template delivery."

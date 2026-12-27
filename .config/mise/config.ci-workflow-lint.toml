@@ -1,2 +1,2 @@
 [settings]
-enable_tools = ["python", "uv", "aqua:jdx/jactionlint", "aqua:koalaman/shellcheck"]
+enable_tools = ["python", "uv", "github:jdx/arbitre", "aqua:koalaman/shellcheck"]

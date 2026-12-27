@@ -63,7 +63,7 @@ jobs:
         run: |
           LINT_ROOT="$RUNNER_TEMP/workflow-lint"
           mkdir -p "$LINT_ROOT"
-          cp -- pyproject.toml uv.lock .github/jactionlint.yaml "$LINT_ROOT/"
+          cp -- pyproject.toml uv.lock .github/arbitre.yaml "$LINT_ROOT/"
           printf 'LINT_ROOT=%s\n' "$LINT_ROOT" >> "$GITHUB_ENV"
 
       - name: Checkout caller repository
@@ -76,4 +76,4 @@ jobs:
           GITHUB_TOKEN: ${{ github.token }}
         run: >-
           uv run --project "$LINT_ROOT" --locked --only-group workflow-lint
-          jactionlint --config-file "$LINT_ROOT/jactionlint.yaml" --no-baseline
+          arbitre --config-file "$LINT_ROOT/arbitre.yaml" --no-baseline
