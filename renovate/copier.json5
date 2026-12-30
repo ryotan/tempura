@@ -1,7 +1,7 @@
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
   // This runtime constraint applies to every Copier template in an opting-in repository.
-  "constraints": {"copier": "==9.19.1"},
+  "constraints": {"copier": "==9.19.2"},
   "packageRules": [
     {
       // Use GitHub tag timestamps to enforce the shared release-age policy.
