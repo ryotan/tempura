@@ -8,7 +8,7 @@
   },
   "devDependencies": {
     "re2": "1.27.3",
-    "renovate": "45.51.0"
+    "renovate": "45.51.1"
   },
   "trustedDependencies": ["re2"]
 }
